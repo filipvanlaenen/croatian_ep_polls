@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 21.0% | 18.2–24.1% | 17.6–24.8% | 17.1–25.4% | 16.3–26.4% |
+| N/A | [Poll Average](average.html) | 21.1% | 18.4–24.1% | 17.8–24.8% | 17.3–25.4% | 16.5–26.4% |
+| [1–16 December 2026](2026-12-16-Ipsos.html) | Ipsos <br> Nova TV | 19.5% | 17.8–21.3% | 17.3–21.9% | 16.9–22.3% | 16.1–23.2% |
 | [1–3 December 2026](2026-12-03-Promocijaplus.html) | Promocija plus <br> RTL | 22.8% | 21.0–24.8% | 20.5–25.4% | 20.0–25.8% | 19.2–26.8% |
 | [1–16 November 2026](2026-11-16-Ipsos.html) | Ipsos <br> Nova TV | 19.2% | 17.6–21.1% | 17.1–21.6% | 16.7–22.0% | 16.0–22.9% |
 | [2–5 November 2026](2026-11-05-Promocijaplus.html) | Promocija plus <br> RTL | 21.6% | 19.8–23.5% | 19.3–24.0% | 18.9–24.5% | 18.0–25.5% |
@@ -34,7 +35,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [2–5 February 2026](2026-02-05-Promocijaplus.html) | Promocija plus <br> RTL | 26.6% | N/A | N/A | N/A | N/A |
 | [3–19 January 2026](2026-01-19-Ipsos.html) | Ipsos <br> Nova TV | 24.2% | N/A | N/A | N/A | N/A |
 | [1–19 December 2025](2025-12-19-Ipsos.html) | Ipsos <br> Nova TV | 23.4% | N/A | N/A | N/A | N/A |
-| [1–4 December 2025](2025-12-04-Promocijaplus.html) | Promocija plus <br> RTL | 26.9% | N/A | N/A | N/A | N/A |
+| [1–4 December 2025](2025-12-04-Promocijaplus.html) | Promocija plus <br> RTL | 27.0% | N/A | N/A | N/A | N/A |
 | [1–20 November 2025](2025-11-20-Ipsos.html) | Ipsos <br> Nova TV | 24.0% | N/A | N/A | N/A | N/A |
 | [4–6 November 2025](2025-11-06-Promocijaplus.html) | Promocija plus <br> RTL | 28.1% | N/A | N/A | N/A | N/A |
 | [1–20 October 2025](2025-10-20-Ipsos.html) | Ipsos <br> Nova TV | 21.4% | N/A | N/A | N/A | N/A |
@@ -105,14 +106,14 @@ The following table shows the probability mass function per percentage block of 
 | 12.5–13.5% | 0% | 100% |  |
 | 13.5–14.5% | 0% | 100% |  |
 | 14.5–15.5% | 0.1% | 100% |  |
-| 15.5–16.5% | 0.8% | 99.9% |  |
-| 16.5–17.5% | 4% | 99.1% |  |
-| 17.5–18.5% | 10% | 95% |  |
-| 18.5–19.5% | 15% | 86% |  |
-| 19.5–20.5% | 14% | 71% |  |
-| 20.5–21.5% | 13% | 56% | Median |
-| 21.5–22.5% | 14% | 43% |  |
-| 22.5–23.5% | 13% | 29% |  |
+| 15.5–16.5% | 0.5% | 99.9% |  |
+| 16.5–17.5% | 3% | 99.4% |  |
+| 17.5–18.5% | 8% | 97% |  |
+| 18.5–19.5% | 14% | 88% |  |
+| 19.5–20.5% | 15% | 74% |  |
+| 20.5–21.5% | 14% | 59% | Median |
+| 21.5–22.5% | 15% | 44% |  |
+| 22.5–23.5% | 14% | 30% |  |
 | 23.5–24.5% | 10% | 16% |  |
 | 24.5–25.5% | 5% | 6% |  |
 | 25.5–26.5% | 2% | 2% |  |
@@ -130,6 +131,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 3 | 3–4 | 3–4 | 3–4 | 2–4 |
+| [1–16 December 2026](2026-12-16-Ipsos.html) | Ipsos <br> Nova TV | 3 | 3–4 | 3–4 | 2–4 | 2–4 |
 | [1–3 December 2026](2026-12-03-Promocijaplus.html) | Promocija plus <br> RTL | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | [1–16 November 2026](2026-11-16-Ipsos.html) | Ipsos <br> Nova TV | 3 | 3 | 3 | 3 | 2–4 |
 | [2–5 November 2026](2026-11-05-Promocijaplus.html) | Promocija plus <br> RTL | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
@@ -212,9 +214,9 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 0.9% | 100% |  |
-| 3 | 65% | 99.1% | Median |
-| 4 | 35% | 35% |  |
+| 2 | 2% | 100% |  |
+| 3 | 59% | 98% | Median |
+| 4 | 39% | 39% |  |
 | 5 | 0% | 0% |  |
 
 

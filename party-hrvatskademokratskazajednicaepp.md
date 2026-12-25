@@ -11,6 +11,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 30.8% | 28.8–32.9% | 28.2–33.5% | 27.7–34.1% | 26.8–35.1% |
+| [1–16 December 2026](2026-12-16-Ipsos.html) | Ipsos <br> Nova TV | 30.6% | 28.7–32.8% | 28.1–33.3% | 27.6–33.9% | 26.7–34.9% |
 | [1–3 December 2026](2026-12-03-Promocijaplus.html) | Promocija plus <br> RTL | 31.0% | 28.9–33.1% | 28.3–33.7% | 27.8–34.2% | 26.9–35.3% |
 | [1–16 November 2026](2026-11-16-Ipsos.html) | Ipsos <br> Nova TV | 30.6% | 28.7–32.7% | 28.1–33.3% | 27.6–33.8% | 26.7–34.8% |
 | [2–5 November 2026](2026-11-05-Promocijaplus.html) | Promocija plus <br> RTL | 30.7% | 28.6–32.8% | 28.1–33.4% | 27.6–33.9% | 26.6–35.0% |
@@ -34,7 +35,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [2–5 February 2026](2026-02-05-Promocijaplus.html) | Promocija plus <br> RTL | 35.2% | N/A | N/A | N/A | N/A |
 | [3–19 January 2026](2026-01-19-Ipsos.html) | Ipsos <br> Nova TV | 32.6% | N/A | N/A | N/A | N/A |
 | [1–19 December 2025](2025-12-19-Ipsos.html) | Ipsos <br> Nova TV | 31.5% | N/A | N/A | N/A | N/A |
-| [1–4 December 2025](2025-12-04-Promocijaplus.html) | Promocija plus <br> RTL | 32.9% | N/A | N/A | N/A | N/A |
+| [1–4 December 2025](2025-12-04-Promocijaplus.html) | Promocija plus <br> RTL | 33.0% | N/A | N/A | N/A | N/A |
 | [1–20 November 2025](2025-11-20-Ipsos.html) | Ipsos <br> Nova TV | 31.0% | N/A | N/A | N/A | N/A |
 | [4–6 November 2025](2025-11-06-Promocijaplus.html) | Promocija plus <br> RTL | 32.3% | N/A | N/A | N/A | N/A |
 | [1–20 October 2025](2025-10-20-Ipsos.html) | Ipsos <br> Nova TV | 27.7% | N/A | N/A | N/A | N/A |
@@ -122,7 +123,7 @@ The following table shows the probability mass function per percentage block of 
 | 29.5–30.5% | 22% | 79% |  |
 | 30.5–31.5% | 24% | 57% | Median |
 | 31.5–32.5% | 18% | 33% |  |
-| 32.5–33.5% | 10% | 14% |  |
+| 32.5–33.5% | 10% | 15% |  |
 | 33.5–34.5% | 4% | 5% |  |
 | 34.5–35.5% | 1.0% | 1.2% |  |
 | 35.5–36.5% | 0.2% | 0.2% |  |
@@ -137,7 +138,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 5 | 4–5 | 4–5 | 4–5 | 4–6 |
+| N/A | [Poll Average](average.html) | 5 | 4–5 | 4–5 | 4–5 | 4–5 |
+| [1–16 December 2026](2026-12-16-Ipsos.html) | Ipsos <br> Nova TV | 5 | 4–5 | 4–5 | 4–5 | 4–5 |
 | [1–3 December 2026](2026-12-03-Promocijaplus.html) | Promocija plus <br> RTL | 4 | 4–5 | 4–5 | 4–5 | 4–5 |
 | [1–16 November 2026](2026-11-16-Ipsos.html) | Ipsos <br> Nova TV | 5 | 5 | 5 | 5 | 4–6 |
 | [2–5 November 2026](2026-11-05-Promocijaplus.html) | Promocija plus <br> RTL | 5 | 5 | 5 | 4–5 | 4–6 |
@@ -222,9 +224,9 @@ The following table shows the probability mass function per seat for the [poll a
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 32% | 100% |  |
-| 5 | 68% | 68% | Median |
-| 6 | 0.7% | 0.7% |  |
+| 4 | 46% | 100% |  |
+| 5 | 53% | 54% | Median |
+| 6 | 0.1% | 0.1% |  |
 | 7 | 0% | 0% | Majority |
 
 
